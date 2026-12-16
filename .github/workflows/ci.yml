@@ -46,7 +46,7 @@ jobs:
           VITE_CURRENCY: "$"
 
       - name: Run Lighthouse Audit
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: "./lighthouserc.json"
           uploadArtifacts: true
